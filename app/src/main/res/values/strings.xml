@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">listView4A</string>
+    <string-array name="liczby">
+        <item>231</item>
+        <item>241</item>
+        <item>251</item>
+        <item>261</item>
+
+    </string-array>
+</resources>
